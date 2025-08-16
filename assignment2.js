@@ -1,5 +1,3 @@
-
-
 function addition(a, b) {
     return a + b;
 }
@@ -8,9 +6,11 @@ function subtraction(a, b) {
     return a - b;
 }
 
+
 function multiplication(a, b) {
     return a * b;
 }
+
 
 function division(a, b) {
     if (b === 0) {
@@ -48,3 +48,4 @@ console.log(calculator("divide", 20, 4));     // 5
 console.log(calculator("divide", 10, 0));     // Error: Division by zero is not allowed
 console.log(calculator("invalid", 5, 3));     // Error: Invalid operation
 console.log(calculator("add", "x", 5));       // Error: Invalid number input
+
